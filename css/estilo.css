@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+
+body {
+  font-family: 'Lato', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+    background-color: #8BC34A;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.cancion {
+    display: inline-block;
+    box-shadow: 4px 4px 20px 0px #000000CC;
+    margin: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    position: relative;
+}
+
+.cancion h2 {
+    text-align: center;
+    position: relative;
+    top: 100px;
+    color: #8BC34A;
+    background-color: white;
+    padding: 10px;
+    font-size: 20pt;
+    text-transform: uppercase;
+}
+
+.imagen-cancion {
+    display: block;
+    margin: 20px;
+    border-radius: 5px;
+}
+
+.boton-play-pause {
+    display: inline-block;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    text-decoration: none;
+    color: white;
+    background-color: #8BC34A;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.artista {
+    position: absolute;
+    top: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-weight: bold;
+}
+
+#footer {
+    text-align: center;
+    font-weight: bold;
+    border-top: 2px solid black;
+}
